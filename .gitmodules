@@ -58,6 +58,3 @@
 [submodule "docs/gallery"]
 	path = docs/gallery
 	url = https://github.com/quanttide/quanttide-gallery-of-payment-engineering.git
-[submodule "apps/qtbusiness"]
-	path = apps/qtbusiness
-	url = https://github.com/quanttide/qtbusiness.git
