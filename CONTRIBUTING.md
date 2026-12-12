@@ -37,7 +37,7 @@ fix(provider): 渠道码解析未知码不再静默降级
 4. 纯逻辑（值对象/枚举/纯函数）进标准库；实体、gorm 存储、事务编排、渠道适配留在应用壳（provider）
 5. 多语言方向为 **Dart / Rust**（暂缓），不做 Python 对齐
 
-完整纪律见标准库 [AGENTS.md](packages/quanttide-pay-toolkit/AGENTS.md) 与 [ROADMAP.md](packages/quanttide-pay-toolkit/ROADMAP.md)。
+完整纪律见标准库 [AGENTS.md](packages/quanttide-pay-toolkit/AGENTS.md) 与 [ROADMAP.md](packages/quanttide-pay-toolkit/docs/dev-guide/roadmap.md)。
 
 ## 文档同步
 

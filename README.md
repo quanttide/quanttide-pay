@@ -44,7 +44,7 @@
 `packages/quanttide-pay-toolkit` 承载领域主干（会算钱、会定状态、会推导结果的纯逻辑）：
 
 - **Go 实现**（`packages/go/`）：money / ledger / status / idempotency / order / billing / httpapi / middleware
-- **契约测试**：`tests/fixtures/`（JSON）是契约唯一权威，各语言实现消费同一份断言一致；当前 Go runner 已就位，**多语言方向为 Dart / Rust**（暂缓，详见标准库 [ROADMAP](packages/quanttide-pay-toolkit/ROADMAP.md)）
+- **契约测试**：`tests/fixtures/`（JSON）是契约唯一权威，各语言实现消费同一份断言一致；当前 Go runner 已就位，**多语言方向为 Dart / Rust**（暂缓，详见标准库 [ROADMAP](packages/quanttide-pay-toolkit/docs/dev-guide/roadmap.md)）
 - **状态文档**：标准库 [STATUS.md](packages/quanttide-pay-toolkit/STATUS.md)（交接状态与待办）
 
 ## 参与贡献
